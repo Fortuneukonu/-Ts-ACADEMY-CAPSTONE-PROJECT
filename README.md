@@ -1,7 +1,7 @@
 # Financial Fraud Detection Analysis
 
 ## 1. Project Overview
-This project addresses the critical challenge of securing mobile money ecosystems by detecting fraudulent transactions using machine learning. Using the PaySim dataset—a high-fidelity simulator of mobile money transactions—I analyzed a massive scale of over 5.4 million records to distinguish between legitimate behavior and fraudulent patterns.
+This project addresses the critical challenge of securing mobile money ecosystems by detecting fraudulent transactions using machine learning. Using the PaySim dataset; a high-fidelity simulator of mobile money transactions. I analyzed a massive scale of over 5.4 million records to distinguish between legitimate behavior and fraudulent patterns.
 
 The workflow transitions from Exploratory Data Analysis (EDA) and Memory Optimization to a comparative study between Linear Baseline models and Ensemble Learning architectures.
 
