@@ -1,4 +1,4 @@
-# Financial Fraud Detection Analysis: A Machine Learning Approach
+# Financial Fraud Detection Analysis
 
 ## 1. Project Overview
 This project addresses the critical challenge of securing mobile money ecosystems by detecting fraudulent transactions using machine learning. Using the PaySim dataset—a high-fidelity simulator of mobile money transactions—I analyzed a massive scale of over 5.4 million records to distinguish between legitimate behavior and fraudulent patterns.
@@ -41,4 +41,4 @@ The study concludes that the Random Forest classifier is the superior architectu
 ---
 **Author:** Ukonu Fortune  
 **Tools:** Python (Pandas, Scikit-Learn), Matplotlib, Seaborn  
-**Dataset Source:** [PaySim on Kaggle](https://www.kaggle.com/datasets/ealopezrojas/paysim1)
+**Dataset Source:** [PaySim on Kaggle](https://www.kaggle.com/datasets/chendoytshman/fraud-detection-paysim)
